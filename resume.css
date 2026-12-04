@@ -1,0 +1,157 @@
+html {
+    font-size: clamp(11px, 2vw, 16px);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    border-radius: 10px;
+}
+
+.container {
+    width: 90%;
+    margin: 10% auto;
+    display: flex;
+    overflow: hidden;
+    border-radius: 4vw;
+    box-shadow: 1vw 1vw 2vw #323b4c;
+}
+
+.left-container,
+.right-container {
+    display: flex;
+    flex-direction: column;
+    padding: clamp(16px, 2.5vw, 30px);
+    container-type: inline-size;
+}
+
+.left-container h1,
+.right-container h1 {
+    font-size: clamp(1.4rem, 2.4vw + 0.5rem, 2.2rem);
+}
+
+.left-container h2,
+.right-container h2 {
+    font-size: clamp(1.05rem, 1.4vw + 0.4rem, 1.35rem);
+}
+
+.left-container p,
+.left-container li,
+.left-container a,
+.right-container p,
+.right-container li,
+.right-container a {
+    font-size: clamp(0.75rem, 0.45vw + 0.65rem, 0.95rem);
+    overflow-wrap: break-word;
+}
+
+.left-container ul,
+.right-container ul {
+    list-style-position: outside;
+    padding-left: clamp(14px, 3.5cqi, 22px);
+    margin-left: 0;
+}
+
+.left-container ul ul,
+.right-container ul ul {
+    padding-left: clamp(12px, 3cqi, 18px);
+}
+
+/*------------------------------------Left-Container------------------------------------------------*/
+
+.left-container {
+    width: 30%;
+    background-color: #323b4c;
+    color:#dbefed;
+}
+
+#profile-pic {
+    width: 90%;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 2vw auto;
+}
+
+.left-container hr {
+    border: none;
+    height: 2px;
+    background-color: #dbefed;
+    width: 100%;
+    margin: 1vw auto;
+    border-radius: 2px;
+}
+
+/*------------------------------------Contact-Info--------------------------------------------------*/
+
+.contact-info {
+    list-style: none;
+    padding: 0;
+}
+
+.contact-info li {
+    display: flex;
+    align-items: flex-start;
+    gap: .5vw;
+    padding: .5vh 0;
+    margin-left: calc(-1 * clamp(14px, 3.5cqi, 22px));
+}
+
+.contact-info svg {
+    width: 3vw;
+    height: 3vh;
+    flex-shrink: 0;
+    color: #dbefed;
+}
+
+.contact-info address {
+    font-style: normal;
+}
+
+.contact-info a {
+    color: #dbefed;
+    text-decoration: none;
+    min-width: 0;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+    background-color: #378b85;
+}
+
+/*------------------------------------End-Contact-Info--------------------------------------------------*/
+
+/*------------------------------------Education-Info--------------------------------------------------*/
+
+.no-indent {
+    list-style: none;
+    margin-left: calc(-1 * clamp(14px, 3.5cqi, 22px));
+}
+
+
+/*------------------------------------End-Education-Info--------------------------------------------------*/
+
+/*------------------------------------End-Left-Container------------------------------------------------*/
+
+/*------------------------------------Right Container---------------------------------------------------*/
+
+.right-container {
+    width: 70%;
+    background-color: #dbefed;
+    color: #323b4c;
+}
+
+.certification-url {
+    text-decoration: none;
+    word-wrap: break-word;
+    color: #323b4c;
+}
+
+.certification-url:hover {
+    text-decoration: underline;
+    background-color: #378b85;
+    color:  #dbefed;
+}
