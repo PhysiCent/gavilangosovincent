@@ -1,0 +1,339 @@
+section {
+    padding: 10rem 12%;
+    width: 100%;
+    min-height: 100vh;
+    position: relative;
+}
+
+
+.profile-pic {
+    width: 30vw;
+    height: auto;
+    margin: 0 auto;    
+    border-radius: 50%;
+}
+
+.info-box {
+    text-align: center;
+    gap: 1rem;
+    padding: .5rem;
+}
+
+.info-box h3 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    opacity: 0.8;
+}
+
+.info-box h1 {
+    font-size: 4rem;
+    font-weight: 600;
+}
+
+.info-box span {
+    background: linear-gradient(90deg, #9081F5 0%, #59C6E9 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+    font-size: 2rem;
+}
+
+.btn-group {
+    display: flex;
+    gap: 1rem;
+}
+
+.btn {
+    border-radius: 3rem;
+    padding: 0.8rem 1.5rem;
+    border: 2px solid var(--primary-dark-color);
+    background-color: var(--primary-light-color);
+    cursor: pointer;
+    font-weight: 500;
+    text-wrap: nowrap;
+    transition: 0.2s ease-in-out;
+}
+
+.btn:hover {
+    background-color: var(--primary-dark-color);
+    color: var(--primary-light-color);
+    transform: scale(1.1);
+}
+
+.socials-icon {
+    display: flex;
+    gap: 2rem;
+}
+
+.socials-icon i {
+    font-size: 2rem;
+    color: var(--primary-dark-color);
+    cursor: pointer;
+    transition: 0.2s ease-in-out;
+}
+
+.socials-icon i:hover {
+    transform: scale(1.1);
+}
+
+.about-container {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title {
+    font-size: 3rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.about-text {
+    font-size: 1.2rem;
+    line-height: 1.8rem;
+    text-align: justify;
+    max-width: 80%;
+    margin: 0 auto;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.project-card {
+    padding: 3rem, 2rem;
+    text-align: center;
+    gap: 1.5rem;
+    border: 2px solid var(--primary-dark-color);
+    border-radius: 3rem;
+    cursor: pointer;
+    transition: 0.3s ease-in-out;
+}
+
+.project-card:hover {
+    background-color: var(--primary-dark-color);
+    color: var(--primary-light-color);
+    transform: translateY(-10px) scale(1.1);
+}
+
+.project-card img {
+    width: 20vw;
+    border-radius: 1rem;
+}
+
+.project-card:hover .btn {
+    border: 2px solid var(--primary-light-color);
+    color: var(--primary-light-color);
+    background-color: var(--primary-dark-color);
+}
+
+.project-card:hover .btn:hover {
+    border: 2px solid var(--primary-light-color);
+    background-color: var(--primary-light-color);
+    color: var(--primary-dark-color);
+}
+
+.project-card h3 {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.input-box {
+    text-align: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+.input-box input {
+    border-radius: 3rem;
+    border: 2px solid var(--primary-dark-color);
+    padding: 2rem 8rem;
+    font-size: 2rem;
+}
+
+.input-box input::placeholder {
+    font-size: 2rem;
+}
+
+.input {
+    position: relative;
+}
+
+.input i {
+    position: absolute;
+    font-size: 4rem;
+    top: 50%;
+    left: 10px;
+    transform: translate(50%, -50%);
+}
+
+@media(max-width: 1280px) {
+    header {
+        padding: 1rem 2rem;
+        gap: 2rem;
+    }
+    .logo {
+        width: 3rem;
+    }
+    .about .about-container {
+        gap: 3rem;
+    }
+    .input-box input {
+        padding: 2rem 5rem;
+        font-size: 2.5rem;
+    }
+    .input-box input::placeholder{
+        font-size: 2.5rem;
+    }
+    .input-box i {
+        font-size: 2.5rem;
+    }
+
+    .project-card img {
+        width: 40vw;
+    }
+}
+
+@media(max-width: 768px) {
+    header {
+        padding: 1rem 1rem;
+        gap: 1rem;
+    }
+    .logo {
+        width: 2rem;
+    }
+    .hero .flex-row-container {
+        flex-direction: column;
+    }
+    .profile-pic {
+        width: 50vw;
+    }
+    header .visit-btn {
+        display: none;
+    }
+    .input-box input {
+        padding: 1rem 2rem;
+        font-size: 1.8rem;
+    }
+    .input-box input::placeholder{
+        font-size: 1.5rem;
+    }
+    .input-box i {
+        display: none;
+    }
+
+}
+
+@media(max-width: 600px) {
+    #menu-icon {
+        display: block;
+        font-size: 2rem;
+    }
+    .nav-list {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        margin-top: 1rem;
+        width: 100%;
+        padding: 1rem;
+        color: var(--primary-light-color);
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+        background-color: var(--primary-dark-color);
+        border-radius: 3rem;
+        display: none;
+    }
+    .nav-list li {
+        margin-top: 0;
+        padding: 0.5rem;
+    }
+    .nav-list.active{
+        display: flex;
+    }
+    header {
+        padding: .5rem .5rem;
+        width: 100%;
+        gap: 6rem;
+        margin-top: 0;
+    }
+
+    .flex-row-container {
+        padding: 0;
+    }
+
+    .flex-column-container {
+        padding: 0;
+    }
+
+    header .logo {
+        width: 4rem;
+    }
+    .hero {
+        padding: 6rem 8%;
+    }
+    .hero img {
+        width: 70vw;
+    }
+    .info-box h3 {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+    .info-box h1 {
+        font-size: 3rem;
+        font-weight: 600;
+    }
+
+    .info-box span {
+        font-size: 1.2rem;
+    }
+
+    .about {
+        padding-top: 5rem;
+        padding-bottom: 0;
+        gap: .5rem
+    }
+
+    .about-container {
+        gap: 0;
+        padding: 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: .5rem;
+    }
+
+    .about-text {
+        font-size: 1rem;
+        line-height: 1.2rem;
+        max-width: 100%;
+    }
+
+    .input-box input {
+        padding: 0.5rem;
+        width: 80%;
+        font-size: 1.5rem;
+    }
+
+    .input-box input::placeholder{
+        font-size: 1.5rem;
+    }
+    footer ul {
+        gap: 1rem;
+    }
+
+    .project-card img {
+        width: 60vw;
+    }
+}
+
+
