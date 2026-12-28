@@ -53,6 +53,7 @@ section {
     font-weight: 500;
     text-wrap: nowrap;
     transition: 0.2s ease-in-out;
+    color: var(--primary-dark-color);
 }
 
 .btn:hover {
@@ -321,7 +322,7 @@ section {
 
     .input-box input {
         padding: 0.5rem;
-        width: 80%;
+        width: 100%;
         font-size: 1.5rem;
     }
 
