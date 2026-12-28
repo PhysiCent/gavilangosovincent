@@ -106,7 +106,7 @@ section {
 }
 
 .project-card {
-    padding: 3rem, 2rem;
+    padding: 3rem 2rem;
     text-align: center;
     gap: 1.5rem;
     border: 2px solid var(--primary-dark-color);
@@ -186,12 +186,17 @@ section {
     .input-box input {
         padding: 2rem 5rem;
         font-size: 2.5rem;
+        font-weight: 300;
     }
     .input-box input::placeholder{
         font-size: 2.5rem;
     }
     .input-box i {
         font-size: 2.5rem;
+    }
+
+    .project-card img {
+        width: 40vw;
     }
 }
 
@@ -228,11 +233,12 @@ section {
 @media(max-width: 600px) {
     #menu-icon {
         display: block;
-        font-size: 1rem;
+        font-size: 2rem;
     }
     .nav-list {
         position: absolute;
         top: 100%;
+        left: 0;
         margin-top: 1rem;
         width: 100%;
         padding: 1rem;
@@ -240,35 +246,79 @@ section {
         display: flex;
         flex-direction: column;
         text-align: center;
+        gap: 1rem;
         background-color: var(--primary-dark-color);
         border-radius: 3rem;
         display: none;
     }
     .nav-list li {
-        margin-top: 1.5rem;
-        padding: 1rem;
+        margin-top: 0;
+        padding: 0.5rem;
     }
     .nav-list.active{
-        display: block;
+        display: flex;
     }
     header {
-        padding: 1rem 1rem;
+        padding: .5rem .5rem;
         width: 100%;
         gap: 6rem;
         margin-top: 0;
     }
 
+    .flex-row-container {
+        padding: 0;
+    }
+
     .flex-column-container {
-        gap: 1rem;
-        padding: 1rem;
+        padding: 0;
     }
 
     header .logo {
         width: 4rem;
     }
-    .hero img {
-        width: 80vw;
+    .hero {
+        padding: 6rem 8%;
     }
+    .hero img {
+        width: 70vw;
+    }
+    .info-box h3 {
+        font-size: 1.2rem;
+        font-weight: 500;
+    }
+
+    .info-box h1 {
+        font-size: 3rem;
+        font-weight: 600;
+    }
+
+    .info-box span {
+        font-size: 1.2rem;
+    }
+
+    .about {
+        padding-top: 5rem;
+        padding-bottom: 0;
+        gap: .5rem
+    }
+
+    .about-container {
+        gap: 0;
+        padding: 0;
+    }
+
+    .section-title {
+        font-size: 2rem;
+        font-weight: 600;
+        margin-bottom: .5rem;
+    }
+
+    .about-text {
+        font-size: 1rem;
+        line-height: 1.2rem;
+        max-width: 100%;
+    }
+
     .input-box input {
         padding: 0.5rem;
         width: 80%;
@@ -280,6 +330,10 @@ section {
     }
     footer ul {
         gap: 1rem;
+    }
+
+    .project-card img {
+        width: 60vw;
     }
 }
 
